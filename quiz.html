@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz - MedQBank</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar"><div class="logo"><span>Med</span>QBank</div><a href="index.html" class="back-link">← Subjects</a></header>
+<main class="quiz-page">
+<div class="quiz-container">
+<div class="quiz-header"><div><span id="subjectName">Medicine</span><h1 id="quizTitle">Medical MCQs</h1></div><div class="timer-box">⏱ <span id="timer">10:00</span></div></div>
+<div class="progress-area"><div class="progress-text"><span id="questionNumber">Question 1 of 10</span><span id="scoreDisplay">Score: 0</span></div><div class="progress"><div id="progressBar" class="progress-bar"></div></div></div>
+<div class="question-card"><div id="question" class="question">Loading question...</div><div id="options" class="options"></div><div id="explanation" class="explanation hidden"></div><div class="quiz-actions"><button id="submitBtn" class="primary-btn">Submit Answer</button><button id="nextBtn" class="secondary-btn hidden">Next Question →</button></div></div>
+</div>
+</main>
+<script src="js/quiz.js"></script>
+</body>
+</html>

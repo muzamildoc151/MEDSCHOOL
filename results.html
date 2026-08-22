@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results - MedQBank</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar"><div class="logo"><span>Med</span>QBank</div><a href="index.html" class="back-link">Home</a></header>
+<main class="results-page">
+<div class="results-card">
+<span class="badge">QUIZ COMPLETE</span><h1>Your Results</h1>
+<div class="score-circle"><span id="finalScore">0%</span></div>
+<h2 id="resultMessage">Well done!</h2>
+<div class="result-stats"><div><strong id="correctAnswers">0</strong><span>Correct</span></div><div><strong id="wrongAnswers">0</strong><span>Wrong</span></div><div><strong id="totalQuestions">0</strong><span>Total</span></div></div>
+<div class="result-actions"><button onclick="location.href='index.html'" class="primary-btn">Practice Another Subject</button><button onclick="location.href='quiz.html' + location.search" class="secondary-btn">Try Again</button></div>
+</div>
+</main>
+<script src="js/results.js"></script>
+</body>
+</html>

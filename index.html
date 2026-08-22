@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedQBank - Medical MCQs</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="logo"><span>Med</span>QBank</div>
+  <nav><a href="index.html">Home</a><a href="#subjects">Subjects</a><a href="#about">About</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <span class="badge">MBBS MCQ PLATFORM</span>
+    <h1>Prepare smarter.<br><span>Practice better.</span></h1>
+    <p>Practice high-yield medical MCQs by subject, topic and difficulty.</p>
+    <a href="#subjects" class="primary-btn">Start Practicing</a>
+  </div>
+</section>
+<section id="subjects" class="section">
+  <div class="section-heading">
+    <span>QUESTION BANK</span><h2>Choose a Subject</h2>
+    <p>Select a subject to start practicing.</p>
+  </div>
+  <div class="subject-grid">
+    <div class="subject-card" onclick="startQuiz('medicine')"><div class="subject-icon">🩺</div><h3>Medicine</h3><p>Cardiology, respiratory, GI, neurology & more.</p><button>Practice →</button></div>
+    <div class="subject-card" onclick="startQuiz('surgery')"><div class="subject-icon">🔬</div><h3>Surgery</h3><p>General surgery, trauma and surgical principles.</p><button>Practice →</button></div>
+    <div class="subject-card" onclick="startQuiz('pediatrics')"><div class="subject-icon">👶</div><h3>Pediatrics</h3><p>Common pediatric diseases and clinical cases.</p><button>Practice →</button></div>
+    <div class="subject-card" onclick="startQuiz('obgyn')"><div class="subject-icon">👩‍⚕️</div><h3>Obstetrics & Gynecology</h3><p>Obstetrics, gynecology and reproductive medicine.</p><button>Practice →</button></div>
+    <div class="subject-card" onclick="startQuiz('ent')"><div class="subject-icon">👂</div><h3>ENT</h3><p>Ear, nose, throat and head & neck.</p><button>Practice →</button></div>
+    <div class="subject-card" onclick="startQuiz('community-medicine')"><div class="subject-icon">🌍</div><h3>Community Medicine</h3><p>Epidemiology, biostatistics and public health.</p><button>Practice →</button></div>
+  </div>
+</section>
+<section class="features">
+  <div class="feature"><strong>✓</strong><h3>Instant Feedback</h3><p>Know immediately whether your answer is correct.</p></div>
+  <div class="feature"><strong>⏱</strong><h3>Timed Tests</h3><p>Practice under exam-like conditions.</p></div>
+  <div class="feature"><strong>📊</strong><h3>Track Results</h3><p>Your recent scores are saved locally on your device.</p></div>
+</section>
+<section id="about" class="about section"><span>ABOUT</span><h2>Built for medical students</h2><p>MedQBank is a lightweight medical MCQ practice platform. Questions are stored locally as JSON files, so the website does not require a database or backend server.</p></section>
+</main>
+<footer><div class="logo"><span>Med</span>QBank</div><p>Medical MCQ Practice Platform</p><p class="copyright">© 2026 MedQBank</p></footer>
+<script src="js/app.js"></script>
+</body>
+</html>
