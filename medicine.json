@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "subject": "Medicine",
+    "topic": "Gastroenterology",
+    "difficulty": "Easy",
+    "question": "Which organism is most commonly associated with peptic ulcer disease?",
+    "options": [
+      "Escherichia coli",
+      "Helicobacter pylori",
+      "Salmonella typhi",
+      "Staphylococcus aureus"
+    ],
+    "answer": 1,
+    "explanation": "Helicobacter pylori is an important cause of peptic ulcer disease.",
+    "reference": "Standard Internal Medicine"
+  },
+  {
+    "id": 2,
+    "subject": "Medicine",
+    "topic": "Endocrinology",
+    "difficulty": "Easy",
+    "question": "Which electrolyte abnormality is classically associated with primary adrenal insufficiency?",
+    "options": [
+      "Hypernatremia",
+      "Hyperkalemia",
+      "Hypokalemia",
+      "Hyperchloremia"
+    ],
+    "answer": 1,
+    "explanation": "Aldosterone deficiency causes sodium loss and potassium retention.",
+    "reference": "Standard Internal Medicine"
+  },
+  {
+    "id": 3,
+    "subject": "Medicine",
+    "topic": "Cardiology",
+    "difficulty": "Easy",
+    "question": "Which ECG finding is classically associated with hyperkalemia?",
+    "options": [
+      "Peaked T waves",
+      "U waves",
+      "Delta waves",
+      "ST elevation"
+    ],
+    "answer": 0,
+    "explanation": "Tall, peaked T waves are a classic early ECG manifestation of hyperkalemia.",
+    "reference": "Standard Internal Medicine"
+  }
+]
